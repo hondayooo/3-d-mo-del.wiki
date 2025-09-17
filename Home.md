@@ -40,3 +40,30 @@ https://dotnsf.blog.jp/archives/1079153359.html
   </script>
 </body>
 </html>
+
+
+////////////
+// Barcode Detection API が利用可能かを確認
+if ('BarcodeDetector' in window) {
+  // BarcodeDetectorのインスタンスを作成
+  const barcodeDetector = new BarcodeDetector();
+
+  // 読み取りたい画像要素、またはビデオ要素を準備
+  const imageElement = document.querySelector('img'); 
+
+  // 検出を実行
+  barcodeDetector.detect(imageElement)
+    .then(barcodes => {
+      barcodes.forEach(barcode => {
+        // QRコードが検出された場合の処理
+        if (barcode.format === 'qr_code') {
+          console.log('QRコードのデータ:', barcode.rawValue);
+        }
+      });
+    })
+    .catch(err => {
+      console.error('QRコードの検出に失敗しました', err);
+    });
+} else {
+  console.log('このブラウザは Barcode Detection API をサポートしていません。');
+}
