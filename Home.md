@@ -9,13 +9,13 @@ https://qiita.com/RIKIgigasu/items/0c710fa608dd5a7a45cb
 
 https://dotnsf.blog.jp/archives/1079153359.html
 
-<!DOCTYPE html>
-<html lang="ja">
-<head>
+//<!DOCTYPE html>
+//<html lang="ja">
+//<head>
   <meta charset="UTF-8">
   <title>カメラ画像表示</title>
-</head>
-<body>
+//</head>
+//<body>
   <h2>カメラで写真を撮って表示</h2>
   
   <input type="file" id="cameraInput" accept="image/*" capture="environment">
@@ -37,14 +37,14 @@ https://dotnsf.blog.jp/archives/1079153359.html
         reader.readAsDataURL(file);
       }
     });
-  </script>
-</body>
-</html>
+//  </script>
+//</body>
+//</html>
 
 
 ////////////
 // Barcode Detection API が利用可能かを確認
-if ('BarcodeDetector' in window) {
+//if ('BarcodeDetector' in window) {
   // BarcodeDetectorのインスタンスを作成
   const barcodeDetector = new BarcodeDetector();
 
@@ -67,3 +67,12 @@ if ('BarcodeDetector' in window) {
 } else {
   console.log('このブラウザは Barcode Detection API をサポートしていません。');
 }
+
+
+https://qiita.com/thetensnkrs24/items/117741d20188d750d89c
+
+https://kuroeveryday.blogspot.com/2017/12/barcode-scaner-with-quaggajs.html
+
+https://qiita.com/tinymouse/items/6aa75c30f828fe3f0c42
+
+https://ar-note.com/%E3%80%90javascript%E3%80%91html5-qrcode%E3%81%A7%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BBqr%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%82%92%E7%B0%A1%E5%8D%98/
