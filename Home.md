@@ -76,3 +76,15 @@ https://kuroeveryday.blogspot.com/2017/12/barcode-scaner-with-quaggajs.html
 https://qiita.com/tinymouse/items/6aa75c30f828fe3f0c42
 
 https://ar-note.com/%E3%80%90javascript%E3%80%91html5-qrcode%E3%81%A7%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BBqr%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%82%92%E7%B0%A1%E5%8D%98/
+
+
+[stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
+git　　　https://git-scm.com/install/windows
+
+
+[ComfyUI](https://github.com/comfyanonymous/ComfyUI)
+
+[stable-diffusion-webui-forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)
+
+
+
