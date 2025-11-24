@@ -93,3 +93,5 @@ git　　　https://git-scm.com/install/windows
 音声生成[bark](https://github.com/suno-ai/bark)
 
 音楽生成[audiocraft](https://github.com/facebookresearch/audiocraft)
+
+2d、3d編集ソフト　https://www.blender.org/download/lts/4-5/#versions
