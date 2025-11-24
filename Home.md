@@ -78,13 +78,18 @@ https://qiita.com/tinymouse/items/6aa75c30f828fe3f0c42
 https://ar-note.com/%E3%80%90javascript%E3%80%91html5-qrcode%E3%81%A7%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BBqr%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%82%92%E7%B0%A1%E5%8D%98/
 
 
-[stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
+画像生成[stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
 git　　　https://git-scm.com/install/windows
 
 
-[ComfyUI](https://github.com/comfyanonymous/ComfyUI)
+画像生成[ComfyUI](https://github.com/comfyanonymous/ComfyUI)
 
-[stable-diffusion-webui-forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)
+画像生成[stable-diffusion-webui-forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)
 
+画像生成　https://krita.org/ja/
+　　　　　プラグイン[krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion)　　https://github.com/Acly/krita-ai-diffusion/releases
+　　　　　プラグイン[krita-vision-tools](https://github.com/Acly/krita-vision-tools)　　https://github.com/Acly/krita-vision-tools/releases
 
+音声生成[bark](https://github.com/suno-ai/bark)
 
+音楽生成[audiocraft](https://github.com/facebookresearch/audiocraft)
